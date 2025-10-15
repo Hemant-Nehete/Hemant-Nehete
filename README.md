@@ -1,3 +1,5 @@
+## 📄 Resume
+[Download My Resume (PDF)](./Resume.pdf)
 ## Hi there 👋
 
 <!--
